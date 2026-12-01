@@ -1,0 +1,27 @@
+{
+  "name": "presence-mirror",
+  "version": "2.1.0",
+  "description": "Mirror one Discord account's Rich Presence onto several other accounts using headless sessions (no desktop clients required)",
+  "main": "index.js",
+  "scripts": {
+    "link": "node link.js",
+    "start": "node index.js",
+    "desktop": "node index-desktop.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "discord",
+    "rich-presence",
+    "presence",
+    "mirror",
+    "headless",
+    "oauth2"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.16.0",
+    "dotenv": "^16.4.5"
+  }
+}

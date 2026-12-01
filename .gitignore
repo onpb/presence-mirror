@@ -1,0 +1,19 @@
+# Secrets & local data
+.env
+accounts.json
+yt-cache.json
+
+# Dependencies
+node_modules/
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
